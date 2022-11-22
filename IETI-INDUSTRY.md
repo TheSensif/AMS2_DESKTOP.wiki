@@ -7,7 +7,12 @@ Welcome to the Ieti Industry wiki!
 On our Database we currently have the following tables:
 
 Users:
-Which has 2 fields, "name" which will be the username name that will store the diferent users, the name can't be repeated as it is a PK.
+Which has 3 fields, "name" which will be the username name that will store the diferent users, the name can't be repeated as it is a NOT NULL UNIQUE field.
 Also the user will need to a "password" to succesfully log into the app.
 
-![image](https://user-images.githubusercontent.com/73888235/201723948-e9e0f1c6-2b78-47dc-8bf2-bd3dcae7ae7c.png)
+Salts:
+Has 2 fields, its id and the salt that will be added to make the password safer. 
+
+Peper:
+Same as salts table, has 2 fields, its id and the peper that will be added to make the password safer. 
+![image](https://user-images.githubusercontent.com/73888235/203278661-7c93bb3b-427b-4a6b-b18c-ec81a082a076.png)
