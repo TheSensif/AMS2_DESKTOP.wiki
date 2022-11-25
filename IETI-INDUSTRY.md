@@ -23,3 +23,5 @@ Same as salts table, has 2 fields, its id and the peper that will be added to ma
 
 Snapshots only has 4 fields, "id" the identifier, "json" where the component data is saved, "date" the date and time of saving and "name" which is the name that the user himself gives it.
 
+![image](https://user-images.githubusercontent.com/79162240/204033280-982ab8ca-96ea-463f-9800-da484060e84d.png)
+
